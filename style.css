@@ -1,0 +1,8 @@
+.feature-icon {
+  width: 4rem;
+  height: 4rem;
+  border-radius: 0.75rem;  
+}
+.feature-icon img {
+  filter: brightness(0) invert(1);
+}
